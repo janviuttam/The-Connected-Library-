@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.image-box{
+    /* display: flex; */
+    padding-left:500px;
+    height:30vh;
+    width: 100%;
+    background-color:red;
+    align-content: center;
+}
+.image{
+    height: 70%;
+    width: 30%;
+    background-color:blue;
+}
+.summary{
+    padding: 50px;
+    justify-content: center;
+    align-content: center;
+    text-align:center;
+    color:white;
+    height: 600px;
+    width:100%;
+    background-color: black;
+}
+.foot{
+    height:50px;
+    width: 100%;
+    background-color: blueviolet;
+    align-content: center;
+    padding-left: 700px;
+}
